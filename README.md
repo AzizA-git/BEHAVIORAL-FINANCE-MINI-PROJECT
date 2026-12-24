@@ -7,7 +7,33 @@ A reproducible Python mini-project that tests whether retail investor attention 
 The project combines Yahoo Finance prices and earnings surprises, SEC EDGAR Item 2.02 8-K confirmation, and Google Trends search interest in a market-model event study followed by a cross-sectional interaction regression.
 
 ## Research question
+## Project at a glance
 
+- **Sample:** 228 earnings events across 12 US large-cap companies
+- **Period:** April 2020 to November 2024
+- **Data sources:** Yahoo Finance, SEC EDGAR, and Google Trends
+- **Methods:** Python event study and regression analysis
+
+The results suggest a stronger immediate reaction for high-attention
+earnings surprises. The estimated interaction with subsequent drift is
+negative, but not statistically significant at the 10% level. The
+findings are exploratory and do not establish causation.
+
+## Visualizations
+
+### Returns by earnings surprise
+
+![Cumulative abnormal returns by earnings surprise](examples/sample_output/figures/car_by_surprise.png)
+
+### Returns by investor attention
+
+![Cumulative abnormal returns by investor attention](examples/sample_output/figures/car_by_attention.png)
+
+### Earnings surprise and subsequent drift
+
+![Drift versus earnings surprise by attention level](examples/sample_output/figures/drift_vs_surprise_interaction.png)
+
+[View the full sample report](examples/sample_output/summary_report.md)
 **Does retail investor attention accelerate or delay the incorporation of earnings news into stock prices?**
 
 The project distinguishes two outcomes:
